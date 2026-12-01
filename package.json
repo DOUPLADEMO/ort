@@ -1,0 +1,33 @@
+{
+  "name": "ort-etikai-asszisztens",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ÖRT Etikai Asszisztens MVP – forrásmegjelölt tudás-wiki a Magyar Reklámetikai Kódexről és a reklámjogról, Claude Haiku válaszadóval.",
+  "scripts": {
+    "wiki": "node scripts/build-wiki-data.mjs",
+    "check": "python3 scripts/ingest/check_citations.py",
+    "predev": "npm run wiki",
+    "dev": "next dev",
+    "prebuild": "npm run wiki",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.15.0",
+    "@fontsource/titillium-web": "^5.3.0",
+    "next": "15.5.29",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
